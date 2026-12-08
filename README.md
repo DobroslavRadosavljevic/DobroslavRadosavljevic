@@ -73,6 +73,7 @@ I work primarily with TypeScript across the entire stack, from React frontends t
 | Project | Description |
 | ------- | ----------- |
 | 🍮 [Gelatin UI](https://gelatinui.com/) | shadcn registry of polished React components and blocks |
+| 🟢 [Dots Engine](https://dotsengine.dev/) | Free dot matrix loaders for React |
 | 📦 [Boxyard](https://boxyard.dev/) | Compare pricing, limits and features of every cloud sandbox for AI agents |
 | 🖼️ [iframecheck](https://iframecheck.com/) | Test if a page can load in an iframe, and see the headers that block it |
 | 🔒 [favicon-proxy](https://github.com/DobroslavRadosavljevic/favicon-proxy) | Privacy-friendly favicon API for Cloudflare Workers — browsers never hit Google for icons |
