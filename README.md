@@ -74,6 +74,7 @@ I work primarily with TypeScript across the entire stack, from React frontends t
 | ------- | ----------- |
 | 🍮 [Gelatin UI](https://gelatinui.com/) | shadcn registry of polished React components and blocks |
 | 🟢 [Dots Engine](https://dotsengine.dev/) | Free dot matrix loaders for React |
+| 🎉 [hurrah](https://github.com/DobroslavRadosavljevic/hurrah) | Zero-dependency TypeScript particle engine for the web with [100+ live presets](https://hurrah.dobroslav.dev/guides/presets) |
 | 📦 [Boxyard](https://boxyard.dev/) | Compare pricing, limits and features of every cloud sandbox for AI agents |
 | 🖼️ [iframecheck](https://iframecheck.com/) | Test if a page can load in an iframe, and see the headers that block it |
 | 🔒 [favicon-proxy](https://github.com/DobroslavRadosavljevic/favicon-proxy) | Privacy-friendly favicon API for Cloudflare Workers — browsers never hit Google for icons |
